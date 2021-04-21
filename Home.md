@@ -11,7 +11,7 @@ OBSなどの配信ソフトのブラウザソースで使用できます。
 
 Windows版のみ
 
-[こちらから最新版をダウンロード (最新版 v1.0)](https://github.com/CubeZeero/OBS-Twitter-Stream/releases/download/v1.0/obs-twitter-stream_v1.zip)
+[こちらから最新版をダウンロード (最新版 v1.1)](https://github.com/CubeZeero/OBS-Twitter-Stream/releases/download/v1.1/obs-twitter-stream_v1.1.zip)
 
 ## MacOS版について
 
